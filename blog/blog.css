@@ -1,5 +1,4 @@
-/* Copia de archipielagovivo-app/blog/. Si cambias algo, cámbialo allí también. */
-/* MAPA VIVO · BLOG PÚBLICO · estilos neutros, se adaptan con --blog-accent */
+/* ARCHIPIÉLAGO VIVO · BLOG PÚBLICO · estilos neutros, se adaptan con --blog-accent */
 .blog-root { --blog-accent: var(--p, #0f5c6e); --blog-line: #dde2e0; --blog-muted: #5b6461; }
 .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
 .blog-card { display: flex; flex-direction: column; gap: .4rem; }

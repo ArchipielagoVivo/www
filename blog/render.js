@@ -1,6 +1,5 @@
-// Copia de archipielagovivo-app/blog/. Si cambias algo, cámbialo allí también.
 /*
- * MAPA VIVO · BLOG · UTILIDADES COMPARTIDAS
+ * ARCHIPIÉLAGO VIVO · BLOG · UTILIDADES COMPARTIDAS
  * Las usan el panel (vista previa) y la página pública del blog, para que
  * lo que se ve al escribir sea lo mismo que se publica.
  */

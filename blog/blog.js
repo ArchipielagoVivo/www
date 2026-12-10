@@ -1,15 +1,14 @@
-// Copia de archipielagovivo-app/blog/. Si cambias algo, cámbialo allí también.
 /*
- * MAPA VIVO · BLOG PÚBLICO
+ * ARCHIPIÉLAGO VIVO · BLOG PÚBLICO
  * Pinta el listado de entradas o una entrada (?p=<slug>) dentro de
  * cualquier página. Lee directamente de Supabase con la clave anon;
  * solo ve lo publicado (política posts_public_read).
  *
  *   <div id="blog"></div>
- *   <script src="config/instance.js"></script>
+ *   <script src="/blog/config.js"></script>
  *   <script type="module">
- *     import { mountBlog } from './blog/blog.js';
- *     mountBlog(document.getElementById('blog'), window.MAPA_CONFIG);
+ *     import { mountBlog } from "/blog/blog.js";
+ *     mountBlog(document.getElementById('blog'), window.BLOG_CONFIG);
  *   </script>
  */
 import { renderMarkdown, blogImageUrl, formatDate, readingMinutes } from './render.js';
