@@ -649,3 +649,15 @@ h3 {
     grid-template-columns: 1fr;
   }
 }
+
+/* Blog (blog.html + /blog/) */
+#blog.blog-root {
+  --blog-accent: var(--color-primary-dark);
+  --blog-line: var(--color-border);
+  --blog-muted: var(--color-muted);
+  margin-top: 2rem;
+}
+
+.blog-intro {
+  color: var(--color-muted);
+}
