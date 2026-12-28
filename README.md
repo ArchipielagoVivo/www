@@ -1,10 +1,10 @@
 # Archipiélago Vivo — Web principal
 
+> **La web ya no se edita aquí.** La portada, la agenda, el blog y los textos legales están en la carpeta `web/` de [`archipielagovivo-app`](https://github.com/ArchipielagoVivo/archipielagovivo-app), junto al mapa y la inscripción, y desde allí se publican en https://archipielagovivo.org/. Los cambios que se hagan en estas páginas no salen en la web. Aquí quedan una copia de la versión anterior y el servidor de la medición (`Code.gs`, `ANALYTICS_SETUP.md`).
+
 Repositorio de la web pública de **Archipiélago Vivo**, una infraestructura digital para visibilizar, conectar y facilitar el descubrimiento de personas, colectivos, entidades y proyectos que cuidan, transforman y sostienen Canarias.
 
 **Producción:** https://archipielagovivo.org/
-
-> **Cómo se publica:** el workflow *Publicar la web* de `archipielagovivo-app` junta este repositorio con el mapa, la inscripción y el resto de páginas. Un cambio en `main` sale en su siguiente pasada, que puede tardar horas; con **Run workflow** sale al momento.
 
 > Este repositorio contiene la web principal y el tracker común de analítica. Otros servicios del ecosistema —como TV, inscripción y datos— se despliegan desde repositorios o subdominios propios.
 
@@ -15,9 +15,9 @@ Repositorio de la web pública de **Archipiélago Vivo**, una infraestructura di
 | Servicio | URL | Función |
 |---|---|---|
 | Web principal | `https://archipielagovivo.org/` | Presentación, navegación y acceso al ecosistema |
-| Mapa | `https://archipielagovivo.org/map/` | Mapa de iniciativas (repo `archipielagovivo-app`) |
+| Mapa | `https://archipielagovivo.org/mapa.html` | Acceso al mapa de iniciativas |
 | Agenda | `https://archipielagovivo.org/agenda.html` | Acceso a Agenda Viva |
-| Inscripción | `https://archipielagovivo.org/inscripcion/` | Formulario de incorporación (repo `archipielagovivo-app`) |
+| Inscripción | `https://inscripcion.archipielagovivo.org/` | Formulario de incorporación |
 | TV | `https://tv.archipielagovivo.org/` | Emisión audiovisual multicanal |
 | Datos | `https://data.archipielagovivo.org/` | Datos estáticos y feeds públicos |
 
@@ -45,6 +45,7 @@ Repositorios relacionados:
 ├── cookies.html
 ├── aviso-legal.html
 ├── site.webmanifest
+├── CNAME
 ├── logo.png
 ├── logo.webp
 └── ...
@@ -53,13 +54,14 @@ Repositorios relacionados:
 ### Archivos clave
 
 - `index.html` — portada principal.
-- `mapa.html` — lleva al mapa (`/map/`); mantiene vivos los enlaces antiguos.
+- `mapa.html` — entrada al mapa.
 - `agenda.html` — entrada a Agenda Viva.
 - `styles.css` — estilos compartidos de la web principal.
 - `analytics.js` — tracker first-party común para `archipielagovivo.org` y sus subdominios.
 - `Code.gs` — backend de analítica en Google Apps Script.
 - `ANALYTICS_SETUP.md` — documentación operativa de la analítica.
 - `privacidad.html`, `cookies.html`, `aviso-legal.html` — textos legales.
+- `CNAME` — dominio personalizado de GitHub Pages.
 
 ---
 
@@ -497,10 +499,17 @@ Para TV:
 
 # Despliegue
 
-Este repositorio no se publica solo. El workflow *Publicar la web* de
-`archipielagovivo-app` lo junta con el mapa, la inscripción y el resto de
-páginas, y el dominio `archipielagovivo.org` está puesto en ese repositorio
-(**Settings → Pages**). Por eso aquí ya no hay `CNAME`.
+El dominio principal se sirve mediante GitHub Pages usando:
+
+```text
+CNAME
+```
+
+con:
+
+```text
+archipielagovivo.org
+```
 
 Antes de publicar cambios conviene comprobar:
 
