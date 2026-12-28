@@ -1,5 +1,7 @@
 # Archipiélago Vivo — Web principal
 
+> **La web ya no se edita aquí.** La portada, la agenda, el blog y los textos legales están en la carpeta `web/` de [`archipielagovivo-app`](https://github.com/ArchipielagoVivo/archipielagovivo-app), junto al mapa y la inscripción, y desde allí se publican en https://archipielagovivo.org/. Los cambios que se hagan en estas páginas no salen en la web. Aquí quedan una copia de la versión anterior y el servidor de la medición (`Code.gs`, `ANALYTICS_SETUP.md`).
+
 Repositorio de la web pública de **Archipiélago Vivo**, una infraestructura digital para visibilizar, conectar y facilitar el descubrimiento de personas, colectivos, entidades y proyectos que cuidan, transforman y sostienen Canarias.
 
 **Producción:** https://archipielagovivo.org/
