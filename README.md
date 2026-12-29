@@ -21,7 +21,7 @@ Navegador → analytics.js → Google Apps Script → hoja de Google, pestaña �
 No usa Google Analytics, cookies ni almacenamiento del navegador.
 
 - **Sesión.** Cada visita recibe un identificador aleatorio que viaja en los enlaces entre `archipielagovivo.org` y sus subdominios (`av_session`, `av_entry`). No se guarda en el navegador.
-- **Origen.** Se conservan los parámetros `utm_*`, `av_location`, `av_island` y `av_municipality` de la dirección. El `referrer` se envía sin parámetros.
+- **Origen.** Se conservan los parámetros `utm_*`, `av_location`, `av_island` y `av_municipality` de la dirección. La página externa de la que llega la visita (`referrer`) no se envía.
 - **Subdominios.** Se anotan con una ruta propia: `https://tv.archipielagovivo.org/` es `/@tv/`.
 - **Pruebas.** Con `?nostats=1` en la dirección no se envía nada, tampoco al seguir enlaces internos.
 
@@ -33,7 +33,7 @@ Además de cada página vista, una página puede enviar otros eventos:
 AVAnalytics.track('tv_channel_change', { channel_id: 'general', action_from: 'fuerteventura' });
 ```
 
-Los valores pueden ser textos, números o sí/no. Hoy los usa la TV. En algunos, como el inicio de la emisión y los errores, añade datos técnicos: navegador (`user_agent`), plataforma, tipo de dispositivo y conexión.
+Los valores pueden ser textos, números o sí/no. Hoy los usa la TV. En algunos, como el inicio de la emisión y los errores, añade datos técnicos: plataforma, tipo de dispositivo y conexión. El navegador (`user_agent`) no se envía aunque una página lo pase.
 
 ### El receptor
 
